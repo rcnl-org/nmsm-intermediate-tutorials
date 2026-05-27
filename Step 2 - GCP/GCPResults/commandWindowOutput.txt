@@ -1,0 +1,384 @@
+Spline nodes for foot 1: 26
+
+<a href = "matlab: helpview('optim','local_min_possible_lsq','CSHelpWindow');">Local minimum possible</a>.
+
+lsqnonlin stopped because the final change in the sum of squares relative to 
+its initial value is less than the value of the <a href = "matlab: helpview('optim','function_tolerance_lsq','CSHelpWindow');">function tolerance</a>.
+
+<<a href = "matlab: createExitMsg({'optimlib:snls:Exit3basic','lsqnonlin'},{'optimlib:snls:Exit3detailed','1.000000e-06'},true,true);;">stopping criteria details</a>>
+
+                                            Norm of      First-order 
+ Iteration  Func-count      Resnorm            step       optimality
+     0        222           3296.89                         1.47e+05
+     1        444           3079.12              10         5.14e+04      
+     2        666           410.119              10         7.26e+04      
+     3        888           184.905         19.0398         2.25e+05      
+     4       1110           104.167      0.00036115         3.55e+04      
+     5       1332           92.7691         20.9701         4.67e+04      
+     6       1554           92.7691          28.217         4.67e+04      
+     7       1776           75.8495         7.05426         1.95e+03      
+     8       1998           75.8495         14.1085         1.95e+03      
+     9       2220           68.9276         3.52713         4.56e+03      
+    10       2442           53.1614         7.05426         6.98e+03      
+    11       2664           33.3668         14.1085         7.19e+04      
+    12       2886            13.388         3.83793         4.96e+04      
+    13       3108            13.388         14.1085         4.96e+04      
+    14       3330           10.3646         3.52713         1.74e+04      
+    15       3552           10.3646         7.05426         1.74e+04      
+    16       3774           9.56055         1.76356         1.29e+04      
+    17       3996           9.05557         1.76356         1.05e+04      
+    18       4218            8.6694         1.76356         1.02e+04      
+    19       4440           8.37217         1.76356         9.51e+03      
+    20       4662           8.19409         1.76356         5.31e+03      
+    21       4884            8.0855         1.76356         3.66e+03      
+
+<a href = "matlab: helpview('optim','solver_stopped_premature','CSHelpWindow');">Solver stopped prematurely</a>.
+
+lsqnonlin stopped because it exceeded the iteration limit,
+<a href = "matlab: helpview('optim','max_iter','CSHelpWindow');">options.MaxIterations</a> = 2.000000e+01.
+
+
+                                            Norm of      First-order 
+ Iteration  Func-count      Resnorm            step       optimality
+     0        222           1842.78                         5.46e+03
+     1        444           250.208         4.55008         1.42e+03      
+     2        666           250.208              10         1.42e+03      
+     3        888           124.813             2.5              434      
+     4       1110           66.5229               5              586      
+     5       1332           49.5402         8.94442              759      
+     6       1554           49.5402         9.85921              759      
+     7       1776           36.6455          2.4648              678      
+     8       1998           31.4925         4.92961         1.78e+03      
+     9       2220           25.8964         4.92961         1.01e+03      
+    10       2442           22.9314         9.85921              473      
+    11       2664           21.4816         9.85921              853      
+    12       2886           20.1992         3.00601              618      
+    13       3108           19.5425     0.000705256              380      
+    14       3330           19.3108     0.000399902              360      
+    15       3552           19.1826     0.000266638              184      
+    16       3774           19.1148     0.000231673              187      
+    17       3996           19.0611      0.00016721             91.8      
+    18       4218           19.0347      0.00015394               92      
+    19       4440           19.0064       0.0001263             80.3      
+    20       4662           18.9931     0.000116394             73.8      
+    21       4884           18.8979        0.410889               82      
+
+<a href = "matlab: helpview('optim','solver_stopped_premature','CSHelpWindow');">Solver stopped prematurely</a>.
+
+lsqnonlin stopped because it exceeded the iteration limit,
+<a href = "matlab: helpview('optim','max_iter','CSHelpWindow');">options.MaxIterations</a> = 2.000000e+01.
+
+
+                                            Norm of      First-order 
+ Iteration  Func-count      Resnorm            step       optimality
+     0        224           219.804                         5.61e+03
+     1        448           57.6918              10              510      
+     2        672           57.6918          15.751              510      
+     3        896           52.4598         3.93776              164      
+     4       1120           45.3001         7.87551              244      
+     5       1344           38.4651         13.1754              208      
+     6       1568            35.885         10.4409             92.5      
+     7       1792           31.9961         3.21295              112      
+     8       2016           28.7054         6.06545              206      
+     9       2240           27.3708         1.90424              210      
+    10       2464           27.2558     0.000292818              145      
+    11       2688           27.2191     0.000151887              144      
+    12       2912           27.1883     0.000117461             80.5      
+    13       3136           27.1766      0.00010436             93.3      
+    14       3360           27.1591     8.76396e-05               59      
+
+<a href = "matlab: helpview('optim','local_min_possible_lsq','CSHelpWindow');">Local minimum possible</a>.
+lsqnonlin stopped because the <a href = "matlab: helpview('optim','norm_current_step','CSHelpWindow');">size of the current step</a> is less than
+the value of the <a href = "matlab: helpview('optim','step_size_tol','CSHelpWindow');">step size tolerance</a>.
+
+<<a href = "matlab: createExitMsg({'optimlib:snls:Exit2basic','lsqnonlin'},{'optimlib:snls:Exit2detailed','8.763959e-05','1.000000e-04'},true,true);;">stopping criteria details</a>>
+{Output argument "coord" (and possibly others) not assigned a value in the execution with "getCoordinateFromName" function.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('setValueFromStorage', 'C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\setValueFromStorage.m', 13)" style="font-weight:bold">setValueFromStorage</a> (<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\setValueFromStorage.m',13,0)">line 13</a>)
+coord = getCoordinateFromName(model, storage.getColumnLabels.get(column));
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('applyValuesFromStorage', 'C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\applyValuesFromStorage.m', 12)" style="font-weight:bold">applyValuesFromStorage</a> (<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\applyValuesFromStorage.m',12,0)">line 12</a>)
+        setValueFromStorage(model, state, storage, i, j, params, ...
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TrcFromMot', 'C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\TrcFromMot.m', 21)" style="font-weight:bold">TrcFromMot</a> (<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\TrcFromMot.m',21,0)">line 21</a>)
+applyValuesFromStorage(model, state, storage, table, params);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('writeFullBodyKinematicsFromGcp', 'C:\Users\midni\Documents\Github\nmsm-core\src\GroundContactPersonalization\Saving\writeFullBodyKinematicsFromGcp.m', 82)" style="font-weight:bold">writeFullBodyKinematicsFromGcp</a> (<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\GroundContactPersonalization\Saving\writeFullBodyKinematicsFromGcp.m',82,0)">line 82</a>)
+TrcFromMot(inputs.bodyModel, "preGcpMotion.sto", trcFromMotParams)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('saveGroundContactPersonalizationResults', 'C:\Users\midni\Documents\Github\nmsm-core\src\GroundContactPersonalization\Saving\saveGroundContactPersonalizationResults.m', 50)" style="font-weight:bold">saveGroundContactPersonalizationResults</a> (<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\GroundContactPersonalization\Saving\saveGroundContactPersonalizationResults.m',50,0)">line 50</a>)
+writeFullBodyKinematicsFromGcp(inputs, params, resultsDirectory);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('GroundContactPersonalizationTool', 'C:\Users\midni\Documents\Github\nmsm-core\src\GroundContactPersonalization\GroundContactPersonalizationTool.m', 46)" style="font-weight:bold">GroundContactPersonalizationTool</a> (<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\GroundContactPersonalization\GroundContactPersonalizationTool.m',46,0)">line 46</a>)
+saveGroundContactPersonalizationResults(results, params, ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('runGCPTool', 'C:\Users\midni\OneDrive\OneDrive\RCNL\Intermediate Tutorials\Step 2 - GCP\runGCPTool.m', 5)" style="font-weight:bold">runGCPTool</a> (<a href="matlab: opentoline('C:\Users\midni\OneDrive\OneDrive\RCNL\Intermediate Tutorials\Step 2 - GCP\runGCPTool.m',5,0)">line 5</a>)
+GroundContactPersonalizationTool("GCPSettingsWalking.xml")
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+IdleTimeout has been reached.
+Parallel pool using the 'Processes' profile is shutting down.
+runGCPTool
+Spline nodes for foot 1: 26
+Cleared memory from opensimPointKin mex file.
+
+<a href = "matlab: helpview('optim','local_min_possible_lsq','CSHelpWindow');">Local minimum possible</a>.
+
+lsqnonlin stopped because the final change in the sum of squares relative to 
+its initial value is less than the value of the <a href = "matlab: helpview('optim','function_tolerance_lsq','CSHelpWindow');">function tolerance</a>.
+
+<<a href = "matlab: createExitMsg({'optimlib:snls:Exit3basic','lsqnonlin'},{'optimlib:snls:Exit3detailed','1.000000e-06'},true,true);;">stopping criteria details</a>>
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 16 workers.
+
+                                            Norm of      First-order 
+ Iteration  Func-count      Resnorm            step       optimality
+     0        222           3296.89                         1.47e+05
+     1        444           3079.12              10         5.14e+04      
+     2        666           410.119              10         7.26e+04      
+     3        888           184.905         19.0398         2.25e+05      
+     4       1110           104.167      0.00036115         3.55e+04      
+     5       1332           92.7691         20.9701         4.67e+04      
+     6       1554           92.7691          28.217         4.67e+04      
+     7       1776           75.8495         7.05426         1.95e+03      
+     8       1998           75.8495         14.1085         1.95e+03      
+     9       2220           68.9276         3.52713         4.56e+03      
+    10       2442           53.1614         7.05426         6.98e+03      
+    11       2664           33.3668         14.1085         7.19e+04      
+    12       2886            13.388         3.83793         4.96e+04      
+    13       3108            13.388         14.1085         4.96e+04      
+    14       3330           10.3646         3.52713         1.74e+04      
+    15       3552           10.3646         7.05426         1.74e+04      
+    16       3774           9.56055         1.76356         1.29e+04      
+    17       3996           9.05557         1.76356         1.05e+04      
+    18       4218            8.6694         1.76356         1.02e+04      
+    19       4440           8.37217         1.76356         9.51e+03      
+    20       4662           8.19409         1.76356         5.31e+03      
+    21       4884            8.0855         1.76356         3.66e+03      
+
+<a href = "matlab: helpview('optim','solver_stopped_premature','CSHelpWindow');">Solver stopped prematurely</a>.
+
+lsqnonlin stopped because it exceeded the iteration limit,
+<a href = "matlab: helpview('optim','max_iter','CSHelpWindow');">options.MaxIterations</a> = 2.000000e+01.
+
+
+                                            Norm of      First-order 
+ Iteration  Func-count      Resnorm            step       optimality
+     0        222           1842.78                         5.46e+03
+     1        444           250.208         4.55008         1.42e+03      
+     2        666           250.208              10         1.42e+03      
+     3        888           124.813             2.5              434      
+     4       1110           66.5229               5              586      
+     5       1332           49.5402         8.94442              759      
+     6       1554           49.5402         9.85921              759      
+     7       1776           36.6455          2.4648              678      
+     8       1998           31.4925         4.92961         1.78e+03      
+     9       2220           25.8964         4.92961         1.01e+03      
+    10       2442           22.9314         9.85921              473      
+    11       2664           21.4816         9.85921              853      
+    12       2886           20.1992         3.00601              618      
+    13       3108           19.5425     0.000705256              380      
+    14       3330           19.3108     0.000399902              360      
+    15       3552           19.1826     0.000266638              184      
+    16       3774           19.1148     0.000231673              187      
+    17       3996           19.0611      0.00016721             91.8      
+    18       4218           19.0347      0.00015394               92      
+    19       4440           19.0064       0.0001263             80.3      
+    20       4662           18.9931     0.000116394             73.8      
+    21       4884           18.8979        0.410889               82      
+
+<a href = "matlab: helpview('optim','solver_stopped_premature','CSHelpWindow');">Solver stopped prematurely</a>.
+
+lsqnonlin stopped because it exceeded the iteration limit,
+<a href = "matlab: helpview('optim','max_iter','CSHelpWindow');">options.MaxIterations</a> = 2.000000e+01.
+
+
+                                            Norm of      First-order 
+ Iteration  Func-count      Resnorm            step       optimality
+     0        224           219.804                         5.61e+03
+     1        448           57.6918              10              510      
+     2        672           57.6918          15.751              510      
+     3        896           52.4598         3.93776              164      
+     4       1120           45.3001         7.87551              244      
+     5       1344           38.4651         13.1754              208      
+     6       1568            35.885         10.4409             92.5      
+     7       1792           31.9961         3.21295              112      
+     8       2016           28.7054         6.06545              206      
+     9       2240           27.3708         1.90424              210      
+    10       2464           27.2558     0.000292818              145      
+    11       2688           27.2191     0.000151887              144      
+    12       2912           27.1883     0.000117461             80.5      
+    13       3136           27.1766      0.00010436             93.3      
+    14       3360           27.1591     8.76396e-05               59      
+
+<a href = "matlab: helpview('optim','local_min_possible_lsq','CSHelpWindow');">Local minimum possible</a>.
+lsqnonlin stopped because the <a href = "matlab: helpview('optim','norm_current_step','CSHelpWindow');">size of the current step</a> is less than
+the value of the <a href = "matlab: helpview('optim','step_size_tol','CSHelpWindow');">step size tolerance</a>.
+
+<<a href = "matlab: createExitMsg({'optimlib:snls:Exit2basic','lsqnonlin'},{'optimlib:snls:Exit2detailed','8.763959e-05','1.000000e-04'},true,true);;">stopping criteria details</a>>
+{Output argument "coord" (and possibly others) not assigned a value in the execution with "getCoordinateFromName" function.
+
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('setValueFromStorage', 'C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\setValueFromStorage.m', 13)" style="font-weight:bold">setValueFromStorage</a> (<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\setValueFromStorage.m',13,0)">line 13</a>)
+coord = getCoordinateFromName(model, storage.getColumnLabels.get(column));
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('applyValuesFromStorage', 'C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\applyValuesFromStorage.m', 12)" style="font-weight:bold">applyValuesFromStorage</a> (<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\applyValuesFromStorage.m',12,0)">line 12</a>)
+        setValueFromStorage(model, state, storage, i, j, params, ...
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('TrcFromMot', 'C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\TrcFromMot.m', 21)" style="font-weight:bold">TrcFromMot</a> (<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\TrcFromMot.m',21,0)">line 21</a>)
+applyValuesFromStorage(model, state, storage, table, params);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('writeFullBodyKinematicsFromGcp', 'C:\Users\midni\Documents\Github\nmsm-core\src\GroundContactPersonalization\Saving\writeFullBodyKinematicsFromGcp.m', 82)" style="font-weight:bold">writeFullBodyKinematicsFromGcp</a> (<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\GroundContactPersonalization\Saving\writeFullBodyKinematicsFromGcp.m',82,0)">line 82</a>)
+TrcFromMot(inputs.bodyModel, "preGcpMotion.sto", trcFromMotParams)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('saveGroundContactPersonalizationResults', 'C:\Users\midni\Documents\Github\nmsm-core\src\GroundContactPersonalization\Saving\saveGroundContactPersonalizationResults.m', 50)" style="font-weight:bold">saveGroundContactPersonalizationResults</a> (<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\GroundContactPersonalization\Saving\saveGroundContactPersonalizationResults.m',50,0)">line 50</a>)
+writeFullBodyKinematicsFromGcp(inputs, params, resultsDirectory);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('GroundContactPersonalizationTool', 'C:\Users\midni\Documents\Github\nmsm-core\src\GroundContactPersonalization\GroundContactPersonalizationTool.m', 46)" style="font-weight:bold">GroundContactPersonalizationTool</a> (<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\GroundContactPersonalization\GroundContactPersonalizationTool.m',46,0)">line 46</a>)
+saveGroundContactPersonalizationResults(results, params, ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('runGCPTool', 'C:\Users\midni\OneDrive\OneDrive\RCNL\Intermediate Tutorials\Step 2 - GCP\runGCPTool.m', 5)" style="font-weight:bold">runGCPTool</a> (<a href="matlab: opentoline('C:\Users\midni\OneDrive\OneDrive\RCNL\Intermediate Tutorials\Step 2 - GCP\runGCPTool.m',5,0)">line 5</a>)
+GroundContactPersonalizationTool("GCPSettingsWalking.xml")
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+<a href="matlab: opentoline('C:\Users\midni\Documents\Github\nmsm-core\src\core\motToTrc\setValueFromStorage.m',13,1)">13  </a>coord = getCoordinateFromName(model, storage.getColumnLabels.get(column));
+storage.getColumnLabels.get(column)
+
+ans =
+
+knee_frontal_r
+
+IdleTimeout has been reached.
+Parallel pool using the 'Processes' profile is shutting down.
+{Operation terminated by user during <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.cluster.Local/awaitWorkerCompletion', 'C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+cluster\@Local\Local.m', 228)" style="font-weight:bold">parallel.cluster.Local/awaitWorkerCompletion</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+cluster\@Local\Local.m',228,0)">line 228</a>)
+
+
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.Cluster/hCancelAndAwaitWorkerCompletion', 'C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\@Cluster\Cluster.m', 1053)" style="font-weight:bold">parallel.Cluster/hCancelAndAwaitWorkerCompletion</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\@Cluster\Cluster.m',1053,0)">line 1053</a>)
+                OK = obj.awaitWorkerCompletion(job, timeoutInSeconds);
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.Cluster/hDeleteOneJob', 'C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\@Cluster\Cluster.m', 1026)" style="font-weight:bold">parallel.Cluster/hDeleteOneJob</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\@Cluster\Cluster.m',1026,0)">line 1026</a>)
+            obj.hCancelAndAwaitWorkerCompletion(job, timeoutInSeconds);
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.pool.AbstractInteractiveClient>iDeleteJobs', 'C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+internal\+pool\AbstractInteractiveClient.m', 298)" style="font-weight:bold">parallel.internal.pool.AbstractInteractiveClient>iDeleteJobs</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+internal\+pool\AbstractInteractiveClient.m',298,0)">line 298</a>)
+        cluster.hDeleteOneJob(job, timeoutInSeconds);
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.pool.AbstractInteractiveClient/pStopWorkersAndDisconnect', 'C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+internal\+pool\AbstractInteractiveClient.m', 228)" style="font-weight:bold">parallel.internal.pool.AbstractInteractiveClient/pStopWorkersAndDisconnect</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+internal\+pool\AbstractInteractiveClient.m',228,0)">line 228</a>)
+                        iDeleteJobs( obj.ParallelJob.Parent, ...
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.pool.AbstractInteractiveClient/stopLabsAndDisconnect', 'C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+internal\+pool\AbstractInteractiveClient.m', 157)" style="font-weight:bold">parallel.internal.pool.AbstractInteractiveClient/stopLabsAndDisconnect</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+internal\+pool\AbstractInteractiveClient.m',157,0)">line 157</a>)
+            obj.pStopWorkersAndDisconnect();
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.pool.AbstractClusterPool/delete', 'C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+internal\+pool\@AbstractClusterPool\delete.m', 55)" style="font-weight:bold">parallel.internal.pool.AbstractClusterPool/delete</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+internal\+pool\@AbstractClusterPool\delete.m',55,0)">line 55</a>)
+            aPool.Client.stopLabsAndDisconnect();
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.pool.AbstractClusterPool/hDeleteLeaveHandleValid', 'C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+internal\+pool\@AbstractClusterPool\AbstractClusterPool.m', 501)" style="font-weight:bold">parallel.internal.pool.AbstractClusterPool/hDeleteLeaveHandleValid</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+internal\+pool\@AbstractClusterPool\AbstractClusterPool.m',501,0)">line 501</a>)
+            delete(aPool, 'leaveHandleValid');
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.pool.PoolManager/cleanupStalePools', 'C:\Program Files\MATLAB\R2025b\toolbox\matlab\parallel\+parallel\+internal\+pool\PoolManager.m', 112)" style="font-weight:bold">parallel.internal.pool.PoolManager/cleanupStalePools</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2025b\toolbox\matlab\parallel\+parallel\+internal\+pool\PoolManager.m',112,0)">line 112</a>)
+                        hDeleteLeaveHandleValid(poolToDelete);
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('parallel.internal.pool.PoolArrayManager.cleanupStalePools', 'C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+internal\+pool\PoolArrayManager.m', 31)" style="font-weight:bold">parallel.internal.pool.PoolArrayManager.cleanupStalePools</a> (<a href="matlab: opentoline('C:\Program Files\MATLAB\R2025b\toolbox\parallel\cluster\+parallel\+internal\+pool\PoolArrayManager.m',31,0)">line 31</a>)
+            cleanupStalePools(parallel.internal.pool.PoolManager.getInstance());
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+runGCPTool
+Spline nodes for foot 1: 26
+Cleared memory from opensimPointKin mex file.
+
+<a href = "matlab: helpview('optim','local_min_possible_lsq','CSHelpWindow');">Local minimum possible</a>.
+
+lsqnonlin stopped because the final change in the sum of squares relative to 
+its initial value is less than the value of the <a href = "matlab: helpview('optim','function_tolerance_lsq','CSHelpWindow');">function tolerance</a>.
+
+<<a href = "matlab: createExitMsg({'optimlib:snls:Exit3basic','lsqnonlin'},{'optimlib:snls:Exit3detailed','1.000000e-06'},true,true);;">stopping criteria details</a>>
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 16 workers.
+
+                                            Norm of      First-order 
+ Iteration  Func-count      Resnorm            step       optimality
+     0        222           3296.89                         1.47e+05
+     1        444           3079.12              10         5.14e+04      
+     2        666           410.119              10         7.26e+04      
+     3        888           184.903         19.0397         2.25e+05      
+     4       1110           104.166     0.000361148         3.55e+04      
+     5       1332           92.7677           20.97         4.67e+04      
+     6       1554           92.7677         28.2173         4.67e+04      
+     7       1776           75.8481         7.05432         1.95e+03      
+     8       1998           75.8481         14.1086         1.95e+03      
+     9       2220           68.9262         3.52716         4.56e+03      
+    10       2442           53.1605         7.05432         6.98e+03      
+    11       2664           33.3686         14.1086         7.19e+04      
+    12       2886           13.3881         3.83807         4.96e+04      
+    13       3108           13.3881         14.1086         4.96e+04      
+    14       3330           10.3647         3.52716         1.74e+04      
+    15       3552           10.3647         7.05432         1.74e+04      
+    16       3774           9.56061         1.76358         1.29e+04      
+    17       3996           9.05564         1.76358         1.05e+04      
+    18       4218           8.66945         1.76358         1.02e+04      
+    19       4440           8.37234         1.76358          9.5e+03      
+    20       4662           8.19399         1.76358         5.32e+03      
+    21       4884           8.08555         1.76358         3.66e+03      
+
+<a href = "matlab: helpview('optim','solver_stopped_premature','CSHelpWindow');">Solver stopped prematurely</a>.
+
+lsqnonlin stopped because it exceeded the iteration limit,
+<a href = "matlab: helpview('optim','max_iter','CSHelpWindow');">options.MaxIterations</a> = 2.000000e+01.
+
+
+                                            Norm of      First-order 
+ Iteration  Func-count      Resnorm            step       optimality
+     0        222           1842.79                         5.46e+03
+     1        444           250.228         4.54828         1.42e+03      
+     2        666           250.228              10         1.42e+03      
+     3        888           124.856             2.5              434      
+     4       1110           66.5643               5              587      
+     5       1332           49.5545         8.95131              761      
+     6       1554           49.5545         9.86676              761      
+     7       1776           36.6352         2.46669              678      
+     8       1998           31.4966         4.93338         1.79e+03      
+     9       2220           25.8816         4.93338         1.01e+03      
+    10       2442           22.9197         9.86676              472      
+    11       2664           21.1917         8.49802              703      
+    12       2886           20.0885           3.369              467      
+    13       3108           18.9801         3.63531              503      
+    14       3330           18.6735     0.000444433              261      
+    15       3552           18.5675     0.000275023              242      
+    16       3774            18.507     0.000165883              123      
+    17       3996            18.507         3.17347              123      
+    18       4218           18.4773     0.000157654              150      
+    19       4440           18.4535     9.64716e-05             59.3      
+
+<a href = "matlab: helpview('optim','local_min_possible_lsq','CSHelpWindow');">Local minimum possible</a>.
+lsqnonlin stopped because the <a href = "matlab: helpview('optim','norm_current_step','CSHelpWindow');">size of the current step</a> is less than
+the value of the <a href = "matlab: helpview('optim','step_size_tol','CSHelpWindow');">step size tolerance</a>.
+
+<<a href = "matlab: createExitMsg({'optimlib:snls:Exit2basic','lsqnonlin'},{'optimlib:snls:Exit2detailed','9.647159e-05','1.000000e-04'},true,true);;">stopping criteria details</a>>
+
+                                            Norm of      First-order 
+ Iteration  Func-count      Resnorm            step       optimality
+     0        224           226.109                         5.65e+03
+     1        448           47.6578              10              336      
+     2        672           47.3696     0.000419082              277      
+     3        896           42.0825         4.58061              176      
+     4       1120           35.1137         8.31596              182      
+     5       1344           35.1137         7.72068              182      
+     6       1568           32.0288         1.93017              204      
+     7       1792            30.888         3.34268             84.1      
+     8       2016           29.6671         3.86034              173      
+     9       2240           28.1922         7.63152               81      
+    10       2464           27.3246         2.61912              194      
+    11       2688           27.0748          2.4152              172      
+    12       2912           26.6936         1.80222              172      
+    13       3136           26.6254         1.62025              160      
+    14       3360           26.5884     0.000141541             84.2      
+    15       3584           26.5779      7.6564e-05             80.7      
+
+<a href = "matlab: helpview('optim','local_min_possible_lsq','CSHelpWindow');">Local minimum possible</a>.
+lsqnonlin stopped because the <a href = "matlab: helpview('optim','norm_current_step','CSHelpWindow');">size of the current step</a> is less than
+the value of the <a href = "matlab: helpview('optim','step_size_tol','CSHelpWindow');">step size tolerance</a>.
+
+<<a href = "matlab: createExitMsg({'optimlib:snls:Exit2basic','lsqnonlin'},{'optimlib:snls:Exit2detailed','7.656400e-05','1.000000e-04'},true,true);;">stopping criteria details</a>>
+Cleared memory from opensimPointKin mex file.
+Foot 1 electrical center shift: 
+   -0.0220         0    0.0196
+
+Ground Contact Personalization Runtime: 0.067084 Hours

@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NMSMPipelineDocument Version="1.5.2">
+   <OsimxModel name="Kicking_Model_jmp">
+      <!--File name of associated .osim file-->
+      <associated_osim_model>Kicking_Model_jmp.osim</associated_osim_model>
+      <RCNLContactSurfaceSet>
+         <RCNLContactSurface>
+            <!--Flag indicating whether foot model should be mirrored-->
+            <is_left_foot>true</is_left_foot>
+            <!--Speed of treadmill belt for recorded motion. Set to 0 if not applicable-->
+            <belt_speed>1.2</belt_speed>
+            <!--Names of the force columns in the grf file, ordered X, Y, Z-->
+            <force_columns>ground_force_1_vx ground_force_1_vy ground_force_1_vz</force_columns>
+            <!--Names of the moment columns in the grf file, ordered X, Y, Z-->
+            <moment_columns>ground_moment_1_mx ground_moment_1_my ground_moment_1_mz</moment_columns>
+            <!--Names of the electrical center columns in the grf file, ordered X, Y, Z-->
+            <electrical_center_columns>ground_force_1_px ground_force_1_py ground_force_1_pz</electrical_center_columns>
+            <!--Name of the hindfoot body in the model file-->
+            <hindfoot_body>calcn_l</hindfoot_body>
+            <!--Names of the markers used to define the foot area-->
+            <toe_marker>L_Toe</toe_marker>
+            <medial_marker>L_Toe_Medial</medial_marker>
+            <lateral_marker>L_Toe_Lateral</lateral_marker>
+            <heel_marker>L_Heel</heel_marker>
+            <midfoot_superior_marker>L_Midfoot_Superior</midfoot_superior_marker>
+            <!--The resting spring length of the surface-->
+            <resting_spring_length>0.051764</resting_spring_length>
+            <!--The dynamic friction coefficient of the surface-->
+            <dynamic_friction_coefficient>0.311</dynamic_friction_coefficient>
+            <!--The viscous friction coefficient of the surface-->
+            <viscous_friction_coefficient>0</viscous_friction_coefficient>
+            <!--The damping factor of the surface-->
+            <damping_factor>0.84124</damping_factor>
+            <!--The latching velocity of the surface-->
+            <latching_velocity>0.1</latching_velocity>
+            <!--The set of springs for the contact surface-->
+            <GCPSpringSet>
+               <GCPSpring name="spring_marker_1">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.14357656860621 0.00875490819187681 0.049460945314657</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>52.3995572503418</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_2">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.171789425287077 0.00875490819187681 0.0490962444538628</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>67.4965645687626</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_3">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.200002281967944 0.00875490819187681 0.0487315435930687</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>8.08037044736308</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_4">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.00221488288164835 0.00875490819187681 0.0282777338712463</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>10322.7906308345</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_5">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0304277395625153 0.00875490819187681 0.0279130330104521</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>9844.59660280986</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_6">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0586405962433823 0.00875490819187681 0.0275483321496579</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>9262.91172238635</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_7">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0868534529242493 0.00875490819187681 0.0271836312888638</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>578.367867094329</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_8">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.115066309605116 0.00875490819187681 0.0268189304280696</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>0.183461233432412</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_9">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.143279166285983 0.00875490819187681 0.0264542295672755</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>6.15553173382595</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_10">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.17149202296685 0.00875490819187681 0.0260895287064813</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>443.25306298431</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_11">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.199704879647717 0.00875490819187681 0.0257248278456872</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>0.293055332953693</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_12">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>toes_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.042323458886066 0.00875490819187681 0.0264811662446129</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>9521.72290556525</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_13">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.00191748056142153 0.00875490819187681 0.00527101812386472</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>8849.91226420896</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_14">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0301303372422885 0.00875490819187681 0.00490631726307056</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>6542.78735077879</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_15">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0583431939231555 0.00875490819187681 0.00454161640227641</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>8649.52403351152</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_16">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0865560506040225 0.00875490819187681 0.00417691554148226</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>1346.22462073495</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_17">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.11476890728489 0.00875490819187681 0.0038122146806881</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>401.389638072621</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_18">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.142981763965756 0.00875490819187681 0.00344751381989395</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>938.649340199463</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_19">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.171194620646623 0.00875490819187681 0.0030828129590998</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>2265.84622993271</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_20">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>toes_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0138131998849721 0.00875490819187681 0.00383915135802555</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>2664.32922833221</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_21">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>toes_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0420260565658392 0.00875490819187681 0.0034744504972314</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>9043.79750135438</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_22">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.00162007824119472 0.00875490819187681 -0.0177356976235168</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>2.25195197765945</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_23">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0298329349220617 0.00875490819187681 -0.018100398484311</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>1040.74000604295</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_24">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0580457916029287 0.00875490819187681 -0.0184650993451051</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>4851.44198265453</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_25">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0862586482837957 0.00875490819187681 -0.0188298002058993</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>8632.4762036812</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_26">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.114471504964663 0.00875490819187681 -0.0191945010666934</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>9133.68049117138</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_27">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.14268436164553 0.00875490819187681 -0.0195592019274876</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>9769.15198595218</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_28">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.170897218326397 0.00875490819187681 -0.0199239027882817</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>9067.34854651578</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_29">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>toes_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0135157975647453 0.00875490819187681 -0.019167564389356</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>8617.25792295431</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_30">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>toes_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0417286542456123 0.00875490819187681 -0.0195322652501501</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>3855.90577838042</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_31">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0295355326018349 0.00875490819187681 -0.0411071142316925</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>51.232570017477</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_32">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0577483892827019 0.00875490819187681 -0.0414718150924866</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>902.806267755185</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_33">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0859612459635689 0.00875490819187681 -0.0418365159532808</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>9537.21135418742</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_34">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.114174102644436 0.00875490819187681 -0.0422012168140749</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>9971.35867944181</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_35">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>calcn_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.142386959325303 0.00875490819187681 -0.0425659176748691</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>10266.0419169115</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_36">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>toes_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>-0.0149944614363485 0.00875490819187681 -0.0418095792759433</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>9671.27740995575</spring_constant>
+               </GCPSpring>
+               <GCPSpring name="spring_marker_37">
+                  <!--The body that the spring is attached to-->
+                  <parent_body>toes_l</parent_body>
+                  <!--The location of the spring in the body it is attached to-->
+                  <location>0.0132183952445185 0.00875490819187681 -0.0421742801367375</location>
+                  <!--The modeled spring constant for the spring-->
+                  <spring_constant>247.321186623199</spring_constant>
+               </GCPSpring>
+            </GCPSpringSet>
+         </RCNLContactSurface>
+      </RCNLContactSurfaceSet>
+   </OsimxModel>
+</NMSMPipelineDocument>
